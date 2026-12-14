@@ -17,7 +17,7 @@ A DINOv2 + LinUCB **image preference learning** system. A Gradio app scores imag
 
 ```
 Aestant/
-├── bandit_app.py                     # Entry point: launches the Gradio app on port 7861
+├── main.py                     # Entry point: launches the Gradio app on port 7861
 ├── image_bandit/                     # DINOv2 + LinUCB preference bandit
 │   ├── __init__.py                   # Package exports
 │   ├── app.py                        # Gradio UI (pair loop + manual inference section)
