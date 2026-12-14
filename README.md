@@ -46,7 +46,7 @@ Aestant/
 - Python 3.12 or higher
 - `pip`
 - (Optional) A CUDA-capable GPU — DINOv2 feature extraction uses it automatically when available
-
+- (Optional) venv
 ## Installation
 
 ```bash
@@ -64,7 +64,7 @@ The DINOv2 model (`facebook/dinov2-small`) is downloaded from Hugging Face autom
 ### Starting the Application
 
 ```bash
-python bandit_app.py
+python main.py
 ```
 
 The app launches at `http://127.0.0.1:7861`.
